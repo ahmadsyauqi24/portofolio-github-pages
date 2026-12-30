@@ -1,0 +1,139 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f6f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+.main-header {
+  background: #007BFF;
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.nav-buttons {
+  margin-top: 15px;
+}
+
+.btn-nav {
+  display: inline-block;
+  margin: 5px;
+  background: white;
+  color: #007BFF;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  border: 2px solid white;
+  transition: all 0.3s ease;
+}
+
+.btn-nav:hover {
+  background: #0056b3;
+  color: white;
+  border-color: #0056b3;
+}
+
+.main-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 360px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+.section-title {
+  background: #007BFF;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.img-rumus {
+  width: 100%;
+  max-height: 200px;
+  object-fit: contain;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+input[type="number"] {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #007BFF;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button[type="reset"] {
+  background-color: #ff9800;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+button[type="reset"]:hover {
+  background-color: #e68900;
+}
+
+.output-box {
+  background-color: #e9f7ef;
+  border-left: 5px solid #28a745;
+  padding: 12px;
+  margin-top: 12px;
+  border-radius: 6px;
+  font-family: monospace;
+  white-space: pre-line;
+}
+
+@media screen and (max-width: 768px) {
+  .main-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+}
