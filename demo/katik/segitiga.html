@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Segitiga - Katik</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="main-header">
+    <h1>Hitung Segitiga</h1>
+    <div class="nav-buttons">
+      <a href="index.html" class="btn-nav">Beranda</a>
+      <a href="jajar-genjang.html" class="btn-nav">Jajar Genjang</a>
+    </div>
+  </header>
+
+  <main class="main-wrapper">
+    <!-- Luas Segitiga -->
+    <section class="card">
+      <h2 class="section-title">Luas Segitiga</h2>
+      <img src="img/segitiga.png" alt="segitiga" class="img-rumus">
+      <p>Rumus: <code>L = 1/2 × a × t</code></p>
+      <form id="form-luas">
+        <input type="number" id="alas" placeholder="Masukkan alas (a)" required />
+        <input type="number" id="tinggi" placeholder="Masukkan tinggi (t)" required />
+        <div class="btn-group">
+          <button type="submit">Hitung</button>
+          <button type="reset">Reset</button>
+        </div>
+        <div id="output-luas" class="output-box"></div>
+      </form>
+    </section>
+
+    <!-- Keliling Segitiga -->
+    <section class="card">
+      <h2 class="section-title">Keliling Segitiga</h2>
+      <img src="img/segitiga.png" alt="segitiga" class="img-rumus">
+      <p>Rumus: <code>K = a + b + c</code></p>
+      <form id="form-keliling">
+        <input type="number" id="sisi-a" placeholder="Masukkan sisi a" required />
+        <input type="number" id="sisi-b" placeholder="Masukkan sisi b" required />
+        <input type="number" id="sisi-c" placeholder="Masukkan sisi c" required />
+        <div class="btn-group">
+          <button type="submit">Hitung</button>
+          <button type="reset">Reset</button>
+        </div>
+        <div id="output-keliling" class="output-box"></div>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
